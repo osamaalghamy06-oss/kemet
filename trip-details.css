@@ -1,0 +1,209 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #181615; /* خاصية لتوحيد لون خلفية الموقع بالكامل باللون الداكن */
+  color: #ffffff;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.top-nav {
+  background-color: #1b1918; /* خاصية لتلوين شريط التنقل العلوي لتمييزه عن باقي الصفحة */
+  padding: 20px 50px;
+  border-bottom: 2px solid #f39c38;
+  display: flex; /* خاصية لترتيب اللوجو وقائمة الروابط بجانب بعضهما أفقياً */
+  justify-content: space-between; /* خاصية لتوزيع اللوجو في اليسار والروابط في اليمين */
+  align-items: center; /* خاصية لمحاذاة اللوجو والروابط رأسياً في منتصف الشريط */
+  position: sticky; /* خاصية لتثبيت شريط التنقل في أعلى الشاشة أثناء التمرير لأسفل */
+  top: 0; /* خاصية لتحديد مكان تثبيت شريط التنقل عند بداية الصفحة من الأعلى */
+}
+
+.top-nav .logo {
+  color: #f39c38;
+  font-size: 26px;
+  font-weight: bold;
+  text-decoration: none;
+  letter-spacing: 1px;
+}
+
+.top-nav .menu {
+  list-style: none; /* خاصية لإزالة النقاط الافتراضية من قائمة روابط التنقل */
+  display: flex; /* خاصية لعرض روابط القائمة في صف أفقي واحد */
+  gap: 20px; /* خاصية لعمل مسافة متساوية بين كل رابط والآخر */
+  margin: 0;
+  padding: 0;
+}
+
+.top-nav .menu a {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.top-nav .menu a:hover,
+.top-nav .menu a.current {
+  color: #f39c38;
+  text-decoration: underline;
+}
+
+main {
+  max-width: 1150px;
+  margin: auto; /* خاصية لتوسيط المحتوى الأساسي في منتصف الشاشة */
+  padding: 30px 20px;
+}
+
+.jump-list {
+  list-style: none; /* خاصية لإزالة النقاط من أزرار التنقل بين الرحلات الاثني عشر */
+  display: flex; /* خاصية لعرض أزرار الرحلات بجانب بعضها في صفوف أفقية */
+  flex-wrap: wrap; /* خاصية للسماح بنزول الأزرار لسطر جديد تلقائياً */
+  gap: 10px; /* خاصية لعمل مسافة ثابتة بين أزرار الرحلات */
+  padding: 0;
+  margin-top: 15px;
+}
+
+.badge {
+  background-color: #f39c38; /* خاصية لتلوين شارة العرض بلون الموقع المميز */
+  color: #181615;
+  font-size: 12px;
+  font-weight: bold;
+  padding: 4px 10px;
+  border-radius: 4px; /* خاصية لتدوير حواف الشارة */
+  display: inline-block; /* خاصية لجعل الشارة تأخذ حجم النص فقط مع إمكانية إضافة هوامش داخلية */
+  margin-bottom: 8px;
+}
+
+.btn {
+  display: inline-block; /* خاصية لتحويل الرابط أو الزر إلى عنصر له أبعاد وهوامش داخلية */
+  background-color: #f39c38; /* خاصية لتلوين خلفية الزر باللون البرتقالي الذهبي الموحد للموقع */
+  color: #181615;
+  padding: 8px 16px;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: bold;
+  border: none;
+  border-radius: 5px; /* خاصية لتنعيم زوايا الزر */
+  margin-top: 8px;
+}
+
+.btn:hover {
+  background-color: #181615; /* خاصية لتغيير لون الزر عند مرور الماوس لإعطاء تفاعل بصري */
+  color: #ffffff;
+}
+
+.btn-secondary {
+  display: inline-block; /* خاصية لتحويل رابط الرجوع إلى زر بلون مميز */
+  background-color: #f39c38; /* خاصية لتلوين زر الرجوع باللون المميز للموقع */
+  color: #181615;
+  padding: 8px 14px;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: bold;
+  border-radius: 5px; /* خاصية لتنعيم زوايا زر الرجوع */
+  margin-bottom: 20px;
+}
+
+.white-box {
+  background-color: #ffffff; /* خاصية لوضع تفاصيل كل رحلة داخل حاوية بيضاء واضحة للقراءة */
+  color: #222222;
+  padding: 30px;
+  border: 2px solid #f39c38;
+  border-radius: 8px; /* خاصية لتدوير زوايا الحاوية البيضاء */
+  margin-bottom: 35px;
+}
+
+.white-box h1,
+.white-box h2,
+.white-box h3 {
+  color: #181615;
+  margin-bottom: 12px;
+}
+
+.white-box img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px; /* خاصية لتنعيم زوايا صورة الرحلة */
+  margin: 15px 0;
+}
+
+.white-box p,
+.white-box li {
+  color: #333333;
+  margin-bottom: 8px;
+}
+
+.form-box {
+  background-color: #ffffff; /* خاصية لتلوين خلفية صندوق الحجز بالأبيض */
+  color: #222222;
+  max-width: 550px;
+  margin: auto; /* خاصية لتوسيط صندوق الحجز في منتصف الصفحة */
+  padding: 30px;
+  border: 2px solid #f39c38;
+  border-radius: 8px; /* خاصية لتنعيم زوايا صندوق الحجز */
+}
+
+.form-box h2 {
+  color: #181615;
+  margin-bottom: 10px;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+.form-group label {
+  display: block; /* خاصية لجعل عنوان الحقل يظهر في سطر مستقل فوق خانة الإدخال */
+  font-weight: bold;
+  color: #181615;
+  margin-bottom: 5px;
+}
+
+.form-group input,
+.form-group select {
+  width: 95%;
+  padding: 10px;
+  border: 1px solid #999999;
+  border-radius: 5px; /* خاصية لتدوير زوايا خانات الإدخال */
+  font-size: 14px;
+}
+
+.bottom-footer {
+  background-color: #1b1918; /* خاصية لتلوين خلفية تذييل الصفحة بلون الهوية الداكن للموقع */
+  padding: 40px 50px;
+  border-top: 2px solid #f39c38;
+  margin-top: 50px;
+}
+
+.footer-wrap {
+  max-width: 1100px;
+  margin: auto; /* خاصية لتوسيط محتوى الفوتر في منتصف الشاشة */
+  display: flex; /* خاصية لتقسيم الفوتر إلى ثلاثة أعمدة متجاورة */
+  justify-content: space-between; /* خاصية لتوزيع الأعمدة الثلاثة بمسافات متساوية */
+  gap: 30px; /* خاصية لعمل مسافة فاصلة بين أعمدة الفوتر */
+}
+
+.footer-wrap .col {
+  width: 31%;
+}
+
+.footer-wrap h3 {
+  font-size: 18px;
+  color: #f39c38;
+  margin-bottom: 12px;
+}
+
+.footer-wrap p {
+  font-size: 14px;
+  color: #cccccc;
+  margin-bottom: 8px;
+}
+
+.socials a {
+  color: #f39c38;
+  text-decoration: none;
+  font-weight: bold;
+  margin-right: 12px;
+}
+
+.socials a:hover {
+  text-decoration: underline;
+}

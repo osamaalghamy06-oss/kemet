@@ -1,0 +1,197 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #181615; /* خاصية لتوحيد لون الخلفية الداكن للموقع */
+  color: #ffffff;
+}
+
+/* شريط التنقل العلوي */
+.top-nav {
+  background-color: #1b1918;
+  padding: 20px 50px;
+  border-bottom: 2px solid #f39c38;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky; /* خاصية لتثبيت الشريط في أعلى الشاشة أثناء التمرير */
+  top: 0;
+  z-index: 10;
+}
+
+.logo {
+  color: #f39c38;
+  text-decoration: none;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.menu {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.menu a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.menu a:hover,
+.menu a.current {
+  color: #f39c38;
+}
+
+/* قسم الخلفية بصورة النيل والمراكب */
+main {
+  background-image: url("images/nile-bg.jpeg"); /* لو ملف signup.css جوه فولدر css اكتب ../images/nile-bg.jpg */
+  background-size: cover; /* خاصية لتغطية كامل مساحة الشاشة بالصورة */
+  background-position: center; /* خاصية لتوسيط الصورة في الخلفية */
+  background-attachment: fixed; /* خاصية لتثبيت الصورة أثناء التمرير */
+  padding: 60px 20px;
+  border-bottom: 1px solid #333;
+}
+
+/* صندوق التسجيل في منتصف الشاشة */
+.form-box {
+  background-color: rgba(34, 31, 29, 0.92); /* خاصية لإعطاء الصندوق خلفية داكنة بشفافية خفيفة تندمج مع صورة النيل */
+  max-width: 480px;
+  margin: auto; /* خاصية لتوسيط الصندوق في منتصف الصفحة */
+  padding: 35px 30px;
+  border: 2px solid #f39c38;
+  border-radius: 10px;
+}
+
+.form-box h1 {
+  text-align: center;
+  color: #ffffff;
+  margin-bottom: 8px;
+}
+
+.section-desc {
+  text-align: center;
+  color: #cccccc;
+  font-size: 14px;
+  margin-bottom: 25px;
+}
+
+.form-group {
+  margin-bottom: 16px;
+}
+
+.form-group label,
+.form-group p strong {
+  display: block;
+  margin-bottom: 6px;
+  color: #f39c38;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+/* تنسيق حقول الكتابة */
+.form-group input[type="text"],
+.form-group input[type="email"],
+.form-group input[type="number"],
+.form-group input[type="password"] {
+  width: 100%;
+  padding: 12px;
+  background-color: #181615;
+  border: 1px solid #444;
+  border-radius: 5px;
+  color: #ffffff;
+  font-size: 14px;
+}
+
+.form-group input:focus {
+  outline: none;
+  border-color: #f39c38;
+}
+
+/* تنسيق الاختيارات اللي جنب بعض (Egyptian / Foreigner / Terms) */
+.form-group .inline-label {
+  display: inline;
+  color: #ffffff;
+  font-weight: normal;
+  margin-right: 15px;
+  margin-left: 5px;
+}
+
+/* زرار التسجيل */
+.btn {
+  width: 100%;
+  background-color: #f39c38;
+  color: #181615;
+  padding: 14px;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 8px;
+}
+
+.btn:hover {
+  background-color: #e08924;
+}
+
+/* رابط Sign In تحت الزرار */
+.form-box > p:last-child {
+  text-align: center;
+  margin-top: 18px;
+  font-size: 14px;
+  color: #cccccc;
+}
+
+.form-box > p:last-child a {
+  color: #f39c38;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+/* تذييل الصفحة المكون من 3 أعمدة */
+.bottom-footer {
+  background-color: #1b1918;
+  padding: 40px 50px;
+  border-top: 2px solid #f39c38;
+}
+
+.footer-wrap {
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.footer-wrap .col {
+  width: 30%;
+}
+
+.footer-wrap h3 {
+  color: #f39c38;
+  margin-bottom: 12px;
+}
+
+.footer-wrap p {
+  color: #cccccc;
+  font-size: 14px;
+  line-height: 1.6;
+  margin-bottom: 6px;
+}
+
+.socials a {
+  display: block;
+  color: #ffffff;
+  text-decoration: none;
+  margin-bottom: 8px;
+  font-size: 14px;
+}
+
+.socials a:hover {
+  color: #f39c38;
+}

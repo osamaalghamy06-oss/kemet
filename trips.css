@@ -1,0 +1,263 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #181615; /* خاصية لتوحيد لون خلفية الموقع بالكامل باللون الداكن */
+  color: #ffffff;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.top-nav {
+  background-color: #1b1918; /* خاصية لتلوين شريط التنقل العلوي لتمييزه عن باقي الصفحة */
+  padding: 20px 50px;
+  border-bottom: 2px solid #f39c38;
+  display: flex; /* خاصية لترتيب اللوجو وقائمة الروابط بجانب بعضهما أفقياً */
+  justify-content: space-between; /* خاصية لتوزيع اللوجو في اليسار والروابط في اليمين */
+  align-items: center; /* خاصية لمحاذاة اللوجو والروابط رأسياً في منتصف الشريط */
+  position: sticky; /* خاصية لتثبيت شريط التنقل في أعلى الشاشة أثناء التمرير لأسفل */
+  top: 0; /* خاصية لتحديد مكان تثبيت شريط التنقل عند بداية الصفحة من الأعلى */
+}
+
+.top-nav .logo {
+  color: #f39c38;
+  font-size: 26px;
+  font-weight: bold;
+  text-decoration: none;
+  letter-spacing: 1px;
+}
+
+.top-nav .menu {
+  list-style: none; /* خاصية لإزالة النقاط الافتراضية من قائمة روابط التنقل */
+  display: flex; /* خاصية لعرض روابط القائمة في صف أفقي واحد */
+  gap: 20px; /* خاصية لعمل مسافة متساوية بين كل رابط والآخر */
+  margin: 0;
+  padding: 0;
+}
+
+.top-nav .menu a {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.top-nav .menu a:hover,
+.top-nav .menu a.current {
+  color: #f39c38;
+  text-decoration: underline;
+}
+
+main {
+  max-width: 1150px;
+  margin: auto; /* خاصية لتوسيط المحتوى الأساسي في منتصف الشاشة */
+  padding: 30px 20px;
+}
+
+.hero-banner {
+  background-image: url("images/bg.jpeg"); /* خاصية لوضع صورة سياحية كخلفية للقسم الترحيبي */
+  background-size: cover;
+  background-position: center;
+  text-align: center;
+  padding: 95px 20px;
+  border-bottom: 1px solid #333;
+}
+
+.hero-banner h1 {
+  color: #ffffff;
+  font-size: 40px; /* خاصية لتكبير حجم العنوان الرئيسي ليصبح بارزاً فوق الخلفية */
+  font-weight: bold;
+  text-shadow: 2px 2px 4px #000000, 0px 0px 12px #000000; /* خاصية لإضافة ظل أسود مزدوج وقوي لإبراز العنوان بوضوح */
+}
+
+.hero-banner p {
+  font-size: 18px;
+  font-weight: bold;
+  text-shadow: 2px 2px 4px #000000, 0px 0px 10px #000000; /* خاصية لإضافة ظل أسود خلف الفقرات لسهولة قراءتها فوق الصورة */
+}
+
+.quick-links {
+  list-style: none; /* خاصية لإزالة النقاط من أزرار التنقل بين الأقسام */
+  display: flex; /* خاصية لترتيب أزرار الأقسام بجانب بعضها أفقياً */
+  justify-content: center; /* خاصية لتوسيط الأزرار في منتصف البانر */
+  gap: 15px; /* خاصية لترك مسافة بين كل زر والآخر */
+  padding: 0;
+}
+
+.section-title {
+  font-size: 26px;
+  color: #f39c38;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  border-left: 5px solid #f39c38;
+  padding-left: 12px;
+  margin-bottom: 10px;
+}
+
+.section-desc {
+  color: #cccccc;
+  font-style: italic;
+  margin-bottom: 25px;
+}
+
+.cards-row {
+  display: flex; /* خاصية لعرض بطاقات الرحلات بجانب بعضها في صفوف منظمة */
+  flex-wrap: wrap; /* خاصية للسماح بنزول البطاقات الإضافية لسطر جديد تلقائياً */
+  gap: 20px; /* خاصية لعمل مسافة ثابتة بين البطاقات أفقياً ورأسياً */
+  margin-bottom: 50px;
+}
+
+.card {
+  background-color: #ffffff; /* خاصية لتلوين خلفية البطاقة بالأبيض لإبراز محتواها فوق الخلفية الداكنة */
+  color: #222222;
+  width: 23%; /* خاصية لتكبير عرض البطاقة بحيث تصطف 4 بطاقات بانتظام وتملأ عرض الصفحة */
+  padding: 15px;
+  border: 2px solid #f39c38;
+  border-radius: 8px; /* خاصية لتدوير زوايا البطاقة وإعطائها شكلاً عصرياً */
+}
+
+.card img {
+  width: 100%; /* خاصية لجعل الصورة تمتد بعرض البطاقة بالكامل */
+  height: 180px; /* خاصية لتوحيد ارتفاع الصور بشكل متناسق مع العرض الجديد */
+  border-radius: 6px; /* خاصية لتنعيم زوايا صورة الرحلة داخل البطاقة */
+  margin-bottom: 10px;
+}
+
+.card h3 {
+  font-size: 18px;
+  color: #181615;
+  margin-bottom: 8px;
+}
+
+.card p {
+  font-size: 14px;
+  color: #333333;
+  margin-bottom: 8px;
+}
+
+.badge {
+  background-color: #f39c38; /* خاصية لتلوين شارة الخصم بلون الموقع المميز للفت الانتباه */
+  color: #181615;
+  font-size: 12px;
+  font-weight: bold;
+  padding: 4px 10px;
+  border-radius: 4px; /* خاصية لتدوير حواف شارة الخصم */
+  display: inline-block; /* خاصية لجعل الشارة تأخذ حجم النص فقط مع إمكانية إضافة هوامش داخلية */
+  margin-bottom: 8px;
+}
+
+.btn {
+  display: inline-block; /* خاصية لتحويل الرابط إلى شكل زر له أبعاد وهوامش داخلية */
+  background-color: #f39c38; /* خاصية لتلوين خلفية الزر باللون البرتقالي الذهبي الموحد للموقع */
+  color: #181615;
+  padding: 8px 14px;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: bold;
+  border: none;
+  border-radius: 5px; /* خاصية لتنعيم زوايا الزر */
+  margin-top: 8px;
+  margin-right: 5px;
+}
+
+.btn:hover {
+  background-color: #ffffff; /* خاصية لتغيير لون الزر عند مرور الماوس لإعطاء تفاعل بصري */
+  color: #181615;
+}
+
+.btn-secondary {
+  display: inline-block; /* خاصية لتحويل رابط التفاصيل إلى زر ثانوي بجانب زر الحجز */
+  background-color: #181615; /* خاصية لتلوين الزر الثانوي بلون داكن لتمييزه عن زر الحجز الأساسي */
+  color: #ffffff;
+  padding: 8px 14px;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: bold;
+  border-radius: 5px; /* خاصية لتنعيم زوايا الزر الثانوي */
+  margin-top: 8px;
+  margin-right: 5px;
+}
+
+.white-box {
+  background-color: #ffffff; /* خاصية لوضع جدول المقارنة داخل حاوية بيضاء واضحة للقراءة */
+  color: #222222;
+  padding: 30px;
+  border: 2px solid #f39c38;
+  border-radius: 8px; /* خاصية لتدوير زوايا الحاوية البيضاء */
+  margin-bottom: 40px;
+}
+
+.white-box h2 {
+  color: #181615;
+  margin-bottom: 12px;
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+  margin-top: 10px;
+}
+
+caption {
+  font-weight: bold;
+  font-size: 16px;
+  color: #181615;
+  margin-bottom: 10px;
+  text-align: left;
+}
+
+th, td {
+  border: 1px solid #cccccc;
+  padding: 10px;
+  text-align: left;
+}
+
+thead th {
+  background-color: #181615; /* خاصية لتلوين رأس الجدول بلون الموقع الداكن لتمييز العناوين */
+  color: #f39c38;
+}
+
+tfoot th, tfoot td {
+  background-color: #fff3e0; /* خاصية لتمييز تذييل الجدول بلون فاتح لإبراز ملاحظة العرض */
+  color: #181615;
+}
+
+.bottom-footer {
+  background-color: #1b1918; /* خاصية لتلوين خلفية تذييل الصفحة بلون الهوية الداكن للموقع */
+  padding: 40px 50px;
+  border-top: 2px solid #f39c38;
+  margin-top: 50px;
+}
+
+.footer-wrap {
+  max-width: 1100px;
+  margin: auto; /* خاصية لتوسيط محتوى الفوتر في منتصف الشاشة */
+  display: flex; /* خاصية لتقسيم الفوتر إلى ثلاثة أعمدة متجاورة */
+  justify-content: space-between; /* خاصية لتوزيع الأعمدة الثلاثة بمسافات متساوية */
+  gap: 30px; /* خاصية لعمل مسافة فاصلة بين أعمدة الفوتر */
+}
+
+.footer-wrap .col {
+  width: 31%;
+}
+
+.footer-wrap h3 {
+  font-size: 18px;
+  color: #f39c38;
+  margin-bottom: 12px;
+}
+
+.footer-wrap p {
+  font-size: 14px;
+  color: #cccccc;
+  margin-bottom: 8px;
+}
+
+.socials a {
+  color: #f39c38;
+  text-decoration: none;
+  font-weight: bold;
+  margin-right: 12px;
+}
+
+.socials a:hover {
+  text-decoration: underline;
+}
